@@ -257,15 +257,7 @@ Please keep scene and prefab changes focused, since Unity YAML files merge poorl
 - **Text rendering:** Unity TextMesh Pro. Font: Liberation Sans (SIL OFL). Emoji sprites: EmojiOne (see `Assets/TextMesh Pro/Sprites/EmojiOne Attribution.txt`).
 - The project builds on an earlier game-jam prototype, *Plumbing*, whose fly mechanic and audio setup were carried forward.
 
----
 
-## License
-
-No license has been specified for this repository yet. Until one is added, all rights are reserved by the author. To make the project open source, add a `LICENSE` file (for example [MIT](https://choosealicense.com/licenses/mit/)) and update this section.
-
-Third-party assets (Wwise, metaballs-urp, TextMesh Pro, fonts and sprites) remain under their respective licenses.
-
----
 
 <div align="center">
 
