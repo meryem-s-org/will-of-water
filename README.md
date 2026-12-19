@@ -255,7 +255,6 @@ Please keep scene and prefab changes focused, since Unity YAML files merge poorl
 - **Metaball rendering:** based on [metaballs-urp](https://github.com/daniel-ilett/metaballs-urp) by Daniel Ilett, MIT License (see `Assets/Metaballs/COPYING`).
 - **Audio middleware:** [Audiokinetic Wwise](https://www.audiokinetic.com/), subject to its own license terms.
 - **Text rendering:** Unity TextMesh Pro. Font: Liberation Sans (SIL OFL). Emoji sprites: EmojiOne (see `Assets/TextMesh Pro/Sprites/EmojiOne Attribution.txt`).
-- The project builds on an earlier game-jam prototype, *Plumbing*, whose fly mechanic and audio setup were carried forward.
 
 
 
