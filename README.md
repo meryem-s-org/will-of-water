@@ -11,6 +11,12 @@ A 2D endless-runner where you don't control a character. You control a **living 
 ![Render Pipeline](https://img.shields.io/badge/Render%20Pipeline-URP%207.3.1-blue)
 ![Audio](https://img.shields.io/badge/Audio-Wwise%202019.2-orange)
 ![Platforms](https://img.shields.io/badge/Platforms-Windows%20%7C%20macOS-lightgrey)
+<img width="959" height="539" alt="Screenshot 2026-12-20 111656" src="https://github.com/user-attachments/assets/168ddc38-f5ae-4d23-b62b-404a2822d06d" />
+<img width="959" height="539" alt="Screenshot 2026-12-20 111731" src="https://github.com/user-attachments/assets/eacb7af8-dea9-4a9a-a0a7-21bada9cd178" />
+<img width="959" height="539" alt="Screenshot 2026-12-20 111745" src="https://github.com/user-attachments/assets/fe9fa10d-08c8-457a-a404-b3be0e6619eb" />
+
+
+
 
 [Overview](#overview) · [Gameplay](#gameplay) · [Controls](#controls) · [Getting Started](#getting-started) · [Architecture](#architecture) · [Credits](#credits-and-acknowledgements)
 
@@ -23,6 +29,8 @@ A 2D endless-runner where you don't control a character. You control a **living 
 **Will of Water** is a side-scrolling survival runner built in Unity. The player guides a stream of fluid droplets, rendered as a single cohesive body of water using a real-time **2D metaball shader**, across an endless, procedurally assembled landscape.
 
 The stream is both your avatar and your health bar. Hazards evaporate it, swallow it, or slow it down. To survive, you spend a limited resource called **Will** to leap, vaporise, slow time, or erode obstacles out of your way. The run ends the moment the last droplet is lost.
+<img width="959" height="539" alt="Screenshot 2026-12-20 111815" src="https://github.com/user-attachments/assets/5c8a7e22-7893-4f8b-b555-b8dfd88ffeb9" />
+
 
 ### Highlights
 
@@ -68,6 +76,9 @@ The water moves automatically through the world and is always in one of five sta
 | **Slow** | 5 Will / s | Reduces stream speed while held. |
 | **Erode** | 8 Will / s | Wears away a clay wall in range (3 s of erosion to break). |
 | **Fly** | 15 Will / s | Move up and down while held. |
+<img width="959" height="539" alt="Screenshot 2026-12-20 112621" src="https://github.com/user-attachments/assets/fca956eb-ffa6-4b68-9e69-f2a406742dc8" />
+<img width="959" height="539" alt="Screenshot 2026-12-20 112543" src="https://github.com/user-attachments/assets/9dfd417a-8326-4cda-adbd-63ca9e6fd2c3" />
+
 
 ### Hazards and obstacles
 
@@ -94,6 +105,7 @@ The world is assembled from chunks across five biomes: **Desert, Forest, Grassla
 | **Thrill** | 1.60× | Full speed. The sun shows no mercy. |
 
 Scores increase with survival time, and your **high score** is saved locally between sessions.
+<img width="959" height="539" alt="Screenshot 2026-12-20 111715" src="https://github.com/user-attachments/assets/f425c88f-cd0c-4c7d-ac04-f29962dc42b8" />
 
 ---
 
@@ -107,10 +119,12 @@ Scores increase with survival time, and your **high score** is saved locally bet
 | Turn into mist | `M` |
 | Erode a clay wall | `E` (hold) |
 | Return to menu | `Esc` |
+<img width="959" height="539" alt="Screenshot 2026-12-20 111745" src="https://github.com/user-attachments/assets/fe9fa10d-08c8-457a-a404-b3be0e6619eb" />
 
 Input is handled with Unity's **Input System** package.
 
 ---
+<img width="959" height="539" alt="Screenshot 2026-12-20 112554" src="https://github.com/user-attachments/assets/71fef8da-3a6d-432a-bfb4-0fac464b911b" />
 
 ## Getting Started
 
